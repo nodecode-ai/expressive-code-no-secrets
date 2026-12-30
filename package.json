@@ -1,0 +1,28 @@
+{
+  "name": "expressive-code-no-secrets",
+  "version": "1.0.0",
+  "description": "Expressive Code plugin that hides API keys, tokens and private keys in your code blocks.",
+  "keywords": ["expressive-code", "expressive-code-plugin", "withastro", "starlight", "code-blocks", "secrets", "api-key", "security"],
+  "license": "MIT",
+  "author": "Nodecode (https://nodecode.ai)",
+  "homepage": "https://nodecode.ai/tools/expressive-code-no-secrets",
+  "repository": {"type": "git", "url": "git+https://github.com/nodecode-ai/expressive-code-no-secrets.git"},
+  "bugs": "https://github.com/nodecode-ai/expressive-code-no-secrets/issues",
+  "type": "module",
+  "exports": {
+    ".": {"types": "./index.d.ts", "default": "./src/index.js"}
+  },
+  "types": "./index.d.ts",
+  "files": ["src", "index.d.ts"],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "peerDependencies": {"@expressive-code/core": ">=0.38.0"},
+  "devDependencies": {
+    "@expressive-code/plugin-collapsible-sections": "^0.44.4",
+    "@expressive-code/plugin-line-numbers": "^0.44.4",
+    "expressive-code": "^0.44.4",
+    "rehype-expressive-code": "^0.44.4"
+  }
+}
