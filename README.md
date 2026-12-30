@@ -23,7 +23,8 @@ npm install expressive-code-no-secrets
 Add it to `ec.config.mjs`:
 
 ```js
-import { defineEcConfig } from 'astro-expressive-code' // in Starlight: '@astrojs/starlight/expressive-code'
+// in Starlight: '@astrojs/starlight/expressive-code'
+import { defineEcConfig } from 'astro-expressive-code'
 import { pluginNoSecrets } from 'expressive-code-no-secrets'
 
 export default defineEcConfig({
@@ -42,7 +43,7 @@ Put it before your other plugins, so they don't get to see the key either. It wo
 
 ## What it finds
 
-- Keys and tokens of AWS, GitHub, GitLab, npm, PyPI, RubyGems, Docker Hub, Google, OpenAI, Anthropic, Hugging Face, Groq, xAI, Perplexity, Replicate, NVIDIA, Stripe, Square, Shopify, Slack, Discord, Telegram, Twilio, SendGrid, Resend, Brevo, Mailgun, Mailchimp, DigitalOcean, Heroku, Databricks, Supabase, PlanetScale, Airtable, Notion, Linear, Figma, Atlassian, Postman, Grafana, Dynatrace, Sentry, New Relic, Terraform Cloud, Pulumi, Vault, Doppler and 1Password, and other keys that start with `sk-`
+- Keys and tokens of AWS, GitHub, GitLab, npm, PyPI, RubyGems, Docker Hub, Google, OpenAI, Anthropic, Hugging Face, Groq, xAI, Perplexity, Replicate, NVIDIA, Stripe, Square, Shopify, Slack, Discord, Telegram, Twilio, SendGrid, Resend, Brevo, Mailgun, Mailchimp, DigitalOcean, Heroku, Databricks, Supabase, PlanetScale, Airtable, Notion, Linear, Figma, Atlassian, Postman, Grafana, Dynatrace, Sentry, New Relic, Terraform Cloud, Pulumi, Vault, Doppler, 1Password and age, and other keys that start with `sk-`
 - Private keys, JSON Web Tokens that still work, bearer tokens, and passwords in URLs, `curl -u` and `Basic` headers
 - Values that look random and follow a name like `API_KEY`, `clientSecret`, `X-API-Key` or `--token`
 
